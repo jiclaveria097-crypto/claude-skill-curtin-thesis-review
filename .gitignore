@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (in case anyone runs the docx snippet locally)
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Sample / test theses — do not commit real student work
+*.docx
+*.pdf
+samples/
+test_data/
